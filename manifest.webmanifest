@@ -1,0 +1,17 @@
+{
+  "name": "DISCIPLINE",
+  "short_name": "DISCIPLINE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080909",
+  "theme_color": "#080909",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "assets/chama-verde.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
